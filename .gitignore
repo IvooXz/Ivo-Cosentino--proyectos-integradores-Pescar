@@ -1,0 +1,11 @@
+# Archivos de configuración con contraseñas y claves
+.env
+claves-secretas.txt
+
+# Carpetas pesadas de dependencias
+node_modules/
+dist/
+
+# Archivos temporales de sistemas operativos
+.DS_Store
+Thumbs.db
