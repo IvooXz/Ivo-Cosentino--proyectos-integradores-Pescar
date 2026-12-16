@@ -1,1 +1,1 @@
-let tarifaBase = 7500;
+let tarifaBase = 5000;
