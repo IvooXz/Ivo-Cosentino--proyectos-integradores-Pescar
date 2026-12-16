@@ -1,1 +1,1 @@
-console.log('Hola Git');
+let tarifaBase = 5000;
